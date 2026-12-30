@@ -63,7 +63,7 @@ def render(text):
             continue
         heading = re.match(r"^(#{1,6})\s+(.+)$", line)
         if heading:
-            level = max(2, len(heading[1]))
+            level = min(6, len(heading[1])+ 1)
             title = heading[2].strip()
             base = slug(title)
             anchor = base
