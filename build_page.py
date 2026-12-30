@@ -56,7 +56,6 @@ class Page:
 
 def read_pages():
     pages = []
-    files = sorted(REFERENCES.glob("*.md"))
     files = [WindowsPath('D:/Documents/codex/eryndor-atlas/references/history-zunan.md')]
     for path in files:
         text = path.read_text(encoding="utf-8-sig")
