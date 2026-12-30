@@ -1,0 +1,28 @@
+{
+  "title": "Eryndor Atlas",
+  "categories": {
+    "world": "World",
+    "nation": "Nations",
+    "history": "History",
+    "military": "Military",
+    "religion": "Religion",
+    "character": "Characters"
+  },
+  "image_aliases": {
+    "nation-zunan": ["emblem-zunan-empire.png"],
+    "character-claire": ["character-claire-robe.jpg"],
+    "character-emma": ["character-emma-robe.jpg"],
+    "character-maelle": ["character-maelle-robe.jpg", "character-maelle-armor.jpg"],
+    "character-sciel": ["character-sciel-armor.jpg"],
+    "character-sophie": ["character-sophie-armor.jpg"],
+    "character-stella": ["character-stella-robe.jpg"],
+    "military-zunan": ["zunan-warrior-caste-1.jpg", "zunan-warrior-caste-2.jpg", "zunan-warrior-caste-3.jpg", "zunan-warrior-caste-4.jpg", "zunan-elite-warrior-1.jpg", "zunan-elite-warrior-2.jpg", "zunan-slave-warriors.jpg"]
+  },
+  "related": {
+    "nation-zunan": ["character-aliyah", "character-altair", "character-hassan"],
+    "religion-luminous-path": ["religion-order-of-st-alyssa", "religion-luminous-crusades"]
+  },
+  "map_groups": {
+    "nation-zunan": ["map-zunan.png", "map-nazaar.png", "map-eskihir.png", "map-oberach.png", "map-sura.png"]
+  }
+}

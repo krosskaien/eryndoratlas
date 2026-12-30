@@ -3,7 +3,6 @@
 **Demonym:** Zunan  
 **Capital:** Patra, Sura province  
 **Ruler:** Emperor Hamza  
-**Notable provinces:** Sura, Bursa, Eskihir, Oberach, Melach and Nazaar  
 **Emblem:** A golden sun with a human face, purple eyes and twelve curved rays on a charcoal-black oval field.
 
 The Zunan Empire is the largest nation in Eryndor in terms of both territory and population. Its territory is almost as extensive as that of the other nations combined, although much of it is more sparsely populated.
@@ -20,13 +19,24 @@ The Empire draws inspiration from historical civilizations of the Middle East, N
 
 The imperial nobility includes thirteen prominent dynasties collectively known as the Thirteen Great Houses. House al-Kadir is among them. Lord Bahram al-Kadir currently governs Oberach. Minor nobles also hold titles, estates and influence without belonging to one of the Great Houses.
 
-## Notable Settlements and Institutions
+## Provinces
 
-- **Azimar (Eskihir):** A Zunan city with an established gladiatorial arena.
-- **Karsad (Oberach):** A city with gladiatorial schools and arenas.
-- **Nasaren (Nazaar):** A city known for its palace.
-- **Patra (Sura):** The imperial capital and site of the Grand Circus, a prestigious venue for gladiatorial spectacles.
-
+| Province | Capital city |
+| --- | --- |
+| Akka | Daruk |
+| Alha | Zafira |
+| Alsiyya | Qasirin |
+| Asha | Asharat |
+| Bursa | Nurabad |
+| Eskihir | Azimar |
+| Faysal | Ferahan |
+| Kahf | Kharim |
+| Melach | Maraket |
+| Nasif | Safran |
+| Nazaar | Nasaren |
+| Oberach | Karsad |
+| Sura | Patra |
+| Yahya | Bahira |
 
 ## Population and Appearance
 

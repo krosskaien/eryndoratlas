@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$page_title · $site_title</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/search-index.js"></script>
+  <script defer src="assets/atlas.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✦</span><span>Eryndor <b>Atlas</b></span></a>
+    <button class="menu-button" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+    <div class="search-wrap">
+      <label class="sr-only" for="atlas-search">Search atlas</label>
+      <input type="search" id="atlas-search" placeholder="Search the atlas…" autocomplete="off">
+      <span class="shortcut" aria-hidden="true">/</span>
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <nav aria-label="Main navigation">$navigation</nav>
+    </aside>
+    <main id="main">$content</main>
+  </div>
+  <footer> Eryndor Atlas · Lore reference</footer>
+</body>
+</html>
